@@ -12,4 +12,4 @@ Step 5: Enter 'mvn ninja:run' into Terminal.
 
 Step 6: Goto http://localhost:8080/ in your browser. Goto http://localhost:8080/AcesUp to access the current project. This all local to your machine (hence 'localhost').
 
-Ninja will update your changes in real time while you leave it running in Terminal.
+Why use Ninja? Ninja will update your changes in real time while you leave it running in Terminal. So if you change a file, and save it, you can view your change on localhost immediately without rebuilding or recompiling.

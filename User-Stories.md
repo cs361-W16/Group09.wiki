@@ -33,3 +33,9 @@ Confirmation:
 Conversation: Select a card, then computer decides if it can be removed.  If it can, remove it.
 
 Confirmation:
+
+**Card 7:** As a user, when I remove a card, increase my score by 1 so that I can track how well I am playing the game.
+
+Conversation: Variable for score is increased whenever a card is selected and removed
+
+Confirmation:

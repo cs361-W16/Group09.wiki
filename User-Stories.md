@@ -10,7 +10,7 @@ Conversation:
 
 Confirmation:
 
-**Card 3:**As a user, I want to deal four new cards whenever I can no longer remove cards to progress in the game.
+**Card 3:** As a user, I want to deal four new cards whenever I can no longer remove cards to progress in the game.
 
 Conversation:
 

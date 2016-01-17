@@ -1,6 +1,6 @@
 **Card 1:** As a user, I want the ability to move cards into empty stacks, to progress in the game.
 
-Conversation: After each move, if a stack is empty, ask "do you want to move a card into column x"
+Conversation: After each move, if a stack is empty, ask "do you want to move a card into column x?" and give them the option to say yes or no.  This will repeat for each column, so it covers the event multiple columns are empty.
 
 Confirmation:
 
@@ -18,18 +18,18 @@ Confirmation:
 
 **Card 4:**  As a user, I want to see which cards are on top of each other so I can plan ahead.
 
-Conversation: Make an array that shows the cards in order
+Conversation: Make an array that shows the cards in order, where all the current cards are side by side on the top and the other cards below them are shown as you look down the array.
 
 Confirmation:
 
 **Card 5:** As a user I want to be able to start a new game so I can play a new game.
 
-Conversation: At any time user my push a button to reset
+Conversation: At any time user my push a button to reset the game
 
 Confirmation:
 
 **Card 6:** As a user, I want to remove lower value cards if a higher value card of the same suit is already on a stack, so I can remove it.
 
-Conversation: Select a card, then computer decides if it can be removed
+Conversation: Select a card, then computer decides if it can be removed.  If it can, remove it.
 
 Confirmation:

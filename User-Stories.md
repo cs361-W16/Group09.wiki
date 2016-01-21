@@ -12,7 +12,7 @@ Confirmation:
 
 **Card 3:** As a user, I want to deal four new cards whenever I can no longer remove cards to progress in the game.
 
-Conversation: User inputs a button to draw 4
+Conversation: User inputs clicks on deal to receive a card in each stack.
 
 Confirmation:
 

@@ -90,6 +90,7 @@ I- requires cards to be removed to actually score the game so it depends only on
 
 N- Point's are not that big of a deal if the user is only aiming for four aces, but after losing 90% of their games points will start to matter since they can gauge how they are doing not by wins but by points so we can adjust the value of points depending on how much it means to them.
 it
+
 V- Valuable to 99% of users if they are not winning, not valuable if they are the 1% of user that win the game.
 
 E- Once we have our remove feature implemented we can just add this on top of the remove feature to add points when the user removes a card so it should not take too much time to implement once we have the remove feature implemented.

@@ -20,13 +20,13 @@ Confirmation: When the deal button is selected, 1 card will appear in each colum
 
 Conversation: Make an array that shows the cards in order, where all the current cards are side by side on the top and the other cards below them are shown as you look down the array.
 
-Confirmation: 
+Confirmation:  Visual representation will be shown on page of the current cards in play.
 
 **Card 5:** As a user I want to be able to start a new game so I can play a new game.
 
 Conversation: At any time user my push a button to reset the game
 
-Confirmation:
+Confirmation: When the "New Game" button is selected the game will reset.
 
 **Card 6:** As a user, I want to remove lower value cards if a higher value card of the same suit is already on a stack, so I can remove it.
 

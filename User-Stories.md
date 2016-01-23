@@ -32,10 +32,10 @@ Confirmation: When the "New Game" button is selected the game will reset.
 
 Conversation: Select a card, then computer decides if it can be removed.  If it can, remove it.
 
-Confirmation:
+Confirmation: Once a card is clicked it will either remove it (because it is lower) or do nothing (because it is not possible).
 
 **Card 7:** As a user, when I remove a card, increase my score by 1 so that I can track how well I am playing the game.
 
 Conversation: Variable for score is increased whenever a card is selected and removed
 
-Confirmation:
+Confirmation: Scoreboard will increment in points per card removed.

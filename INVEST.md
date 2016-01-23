@@ -19,10 +19,27 @@ I- Requires a lot of other features to work but being able to win the game in it
 
 N- The user may not always win, but it adds a point to playing the game, because what is the point of playing if you know you'll never win.
 
-V- Valuable to the user since it 
-E
-S
-T
+V- Valuable to the user since it gives the player a goal in the game, versus just drawing cards until they have no more and start a new game.
+
+E-There is only one condition to win so we can implement this as a last feature.
+
+S- Small enough that we can create two possible ways to win, either all aces in the first draw or the user ends with only aces after the last draw and removal from the deck.
+
+T- We can test this by artificially making the first draw be all aces and test if a win message is printed out.
 
 
 **Card 3:** As a user, I want to deal four new cards whenever I want to progress in the game.
+
+I- Requires us to have a deck in place so that the feature can draw from it but the deck is required for the game so it doesn't require other features to actually work, it just needs to draw four cards from the deck every time it is clicked.
+
+N- Required to actually play the game because only one possibility (highly unlikely) where the user wins on the first draw, so this enables them to play the game through by having fresh stock to use.
+
+V- Valuable to progress in the game.
+
+E- We would need to pull the cards out of the deck after we shuffle the deck and making sure it stops after drawing 52 cards (12 draws) which is should take a couple hours to figure out depending on how our board is setup.
+
+S- Just drawing four cards is a small feature in it self.
+
+T- We can test this by just initially running the game since it will require four cards to be drawn in the first place.
+
+**Card 4:** As a user, I want to see which cards are on top of each other so I can plan ahead. 

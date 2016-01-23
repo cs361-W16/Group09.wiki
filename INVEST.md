@@ -78,4 +78,22 @@ N- The user shouldn't be able to remove a card at will so we will only allow mov
 
 V- Required to play or else the user will just draw cards 12 times and quit.
 
-E- 
+E- A little more complex because we would have to adjust for different values and suits but once our deck has been established we can just point to the correct values and suit to allow user to remove cards which should take about the same amount of time to setup the deck.
+
+S- Larger than other features since it is piggybacking off of two other features but not that big since we only have to deal with 4 stacks of cards.
+
+T- Once the game is up and running we can test for the ability to remove cards by setting conditions that would have a Ace of Hearts with a 4 of Hearts, and the option should allow the user to remove the 4 of hearts.
+
+**Card 7:** As a user, when I remove a card, increase my score by 1 so that I can track how well I am playing the game.
+
+I- requires cards to be removed to actually score the game so it depends only on that one feature, scoring just gives the user feedback on how they are progressing.
+
+N- Point's are not that big of a deal if the user is only aiming for four aces, but after losing 90% of their games points will start to matter since they can gauge how they are doing not by wins but by points so we can adjust the value of points depending on how much it means to them.
+it
+V- Valuable to 99% of users if they are not winning, not valuable if they are the 1% of user that win the game.
+
+E- Once we have our remove feature implemented we can just add this on top of the remove feature to add points when the user removes a card so it should not take too much time to implement once we have the remove feature implemented.
+
+S- So small we could omit if we could, but it gives the user hope and thats what really matters.
+
+T- Add points per card removed, testable.

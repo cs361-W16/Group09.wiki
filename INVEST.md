@@ -71,3 +71,11 @@ S- Small since it is basically just setting 0's to everything already on the boa
 T- If the user can start playing that means it is working, and they can reset the game at anytime once they have decided that they want to play a new game instead.
 
 **Card 6:** As a user, I want to remove lower value cards if a higher value card of the same suit is already on a stack, so I can remove it.
+
+I- Requires the cards to be drawn so that it can give the user the option to remove cards and a deck that has already been established with a value and suit, depends on at least two features, but those two features being necessary to play.
+
+N- The user shouldn't be able to remove a card at will so we will only allow moves per the rules of the game.
+
+V- Required to play or else the user will just draw cards 12 times and quit.
+
+E- 

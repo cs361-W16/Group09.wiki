@@ -43,3 +43,31 @@ S- Just drawing four cards is a small feature in it self.
 T- We can test this by just initially running the game since it will require four cards to be drawn in the first place.
 
 **Card 4:** As a user, I want to see which cards are on top of each other so I can plan ahead. 
+
+I - This feature is dependent on the ability to draw cards and is more of a helper feature that allows the user to be smart about there moves.
+
+N- We can start off by being able to show one card below the user and scale up as we finish the feature.
+
+V- Valuable to the user to be able to make smart choices increasing there probability of winning.
+
+E- We can combine this feature with the ability to draw so that we can see changes on the fly so it would take longer to create the draw feature but it would save time on this feature.
+
+S- Having the user view all cards that have been placed is a small feature.
+
+T- We can test this by drawing multiple rounds of cards and being able to see all the value and suits of each card already played before the last draw.
+
+**Card 5:** As a user I want to be able to start a new game so I can play a new game.
+
+I- Independent of everything since it is required to actual start/reset the game.
+
+N- Non-negotiable since it is the only way for the user to play and something that a game maker has to implement to actually call it a 'game'.
+
+V- Required to play.
+
+E- Clearing the board and starting fresh should not take us very long to finish >1 hour.
+
+S- Small since it is basically just setting 0's to everything already on the board.
+
+T- If the user can start playing that means it is working, and they can reset the game at anytime once they have decided that they want to play a new game instead.
+
+**Card 6:** As a user, I want to remove lower value cards if a higher value card of the same suit is already on a stack, so I can remove it.
